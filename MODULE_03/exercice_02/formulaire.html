@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Contact atelier</title>
+    <link rel="stylesheet" href="formulaire.css">
+</head>
+<body>
+    <h1>Contactez-nous</h1>
+
+    <!-- TODO: corriger la structure du formulaire pour répondre aux exigences d'accessibilité -->
+    <form action="#" method="post">
+        <div class="field">
+            <span>Nom complet</span>
+            <input type="text" name="fullname" placeholder="Votre nom">
+        </div>
+
+        <div class="field">
+            <span>Email</span>
+            <input type="email" name="email" placeholder="exemple@domaine.fr">
+        </div>
+
+        <div class="field">
+            <span>Sujet</span>
+            <select name="topic">
+                <option value="">Choisir…</option>
+                <option value="atelier">Atelier</option>
+                <option value="devis">Demande de devis</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <span>Message</span>
+            <textarea name="message" rows="6"></textarea>
+        </div>
+
+        <div class="field checkbox">
+            <input type="checkbox" name="rgpd">
+            <span>J'accepte la politique de confidentialité.</span>
+        </div>
+
+        <button type="submit">Envoyer</button>
+
+        <p class="form-error">Votre message n'a pas pu être envoyé.</p>
+    </form>
+</body>
+</html>

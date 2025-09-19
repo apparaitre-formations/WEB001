@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Gourmand Magazine – Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="branding">
+            <img src="images/logo.svg" alt="Gourmand Magazine" width="56" height="56">
+            <div>
+                <p class="overline">Recettes & astuces</p>
+                <h1>Gourmand Magazine</h1>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#article">Article</a></li>
+                <li><a href="#recettes">Recettes</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="layout">
+        <article id="article" class="article">
+            <header>
+                <p class="category">Recette du mois</p>
+                <h2>Tarte tatin de tomates confites</h2>
+                <p class="meta">Préparation 25 min · Cuisson 35 min · Difficile</p>
+            </header>
+
+            <figure>
+                <img src="images/tarte-tatin.jpg" alt="Tarte tatin de tomates présentée sur une planche en bois">
+                <figcaption>Un caramel léger et des tomates confites pour une tarte tatin salée.</figcaption>
+            </figure>
+
+            <section aria-labelledby="ingredients-title" class="ingredients">
+                <h3 id="ingredients-title">Ingrédients</h3>
+                <ul>
+                    <li>1 pâte feuilletée</li>
+                    <li>800 g de tomates cerises</li>
+                    <li>2 c. à soupe de sucre roux</li>
+                    <li>1 branche de thym, fleur de sel</li>
+                </ul>
+            </section>
+
+            <section aria-labelledby="steps-title" class="steps">
+                <h3 id="steps-title">Préparation</h3>
+                <ol>
+                    <li>Faire revenir les tomates avec le sucre.</li>
+                    <li>Déposer dans un moule, recouvrir de pâte, enfourner 35 min à 190°C.</li>
+                    <li>Laisser tiédir 5 minutes, retourner avec précaution et servir.</li>
+                </ol>
+            </section>
+        </article>
+
+        <aside class="sidebar" aria-labelledby="recettes-heading">
+            <h2 id="recettes-heading">Recettes populaires</h2>
+            <div id="recettes" class="cards">
+                <article class="card">
+                    <h3>Tartine ricotta & figues</h3>
+                    <p>Une tartine sucrée-salée prête en 10 minutes.</p>
+                    <a class="card-link" href="#">Voir la recette</a>
+                </article>
+                <article class="card">
+                    <h3>Soupe courge & coco</h3>
+                    <p>Velouté réconfortant aux notes épicées.</p>
+                    <a class="card-link" href="#">Voir la recette</a>
+                </article>
+                <article class="card">
+                    <h3>Gnocchis maison</h3>
+                    <p>Un pas-à-pas pour des gnocchis moelleux.</p>
+                    <a class="card-link" href="#">Voir la recette</a>
+                </article>
+                <article class="card">
+                    <h3>Mousse chocolat vegan</h3>
+                    <p>Un dessert aérien sans œufs.</p>
+                    <a class="card-link" href="#">Voir la recette</a>
+                </article>
+            </div>
+        </aside>
+    </main>
+
+    <section id="contact" class="contact">
+        <h2>Restons en contact</h2>
+        <form novalidate>
+            <div class="field">
+                <label for="fullname">Nom complet</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Anne Dupont">
+            </div>
+            <div class="field">
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" name="email" placeholder="anne@example.com">
+            </div>
+            <div class="field">
+                <label for="topic">Sujet</label>
+                <select id="topic" name="topic">
+                    <option value="">Choisir…</option>
+                    <option value="atelier">Atelier cuisine</option>
+                    <option value="partenariat">Partenariat</option>
+                </select>
+            </div>
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6"></textarea>
+            </div>
+            <div class="field checkbox">
+                <input type="checkbox" id="rgpd" name="rgpd">
+                <label for="rgpd">J'accepte que mes données soient utilisées pour me recontacter.</label>
+            </div>
+            <div class="actions">
+                <button type="submit">Envoyer</button>
+                <p class="form-feedback" aria-live="polite"></p>
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Gourmand Magazine – Tous droits réservés.</p>
+        <nav aria-label="Liens secondaires">
+            <ul>
+                <li><a href="#">Mentions légales</a></li>
+                <li><a href="#">Accessibilité</a></li>
+                <li><a href="#">Plan du site</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
